@@ -18,7 +18,7 @@
 
 ## 配图
 
-`images/` 内含 7 张：封面、四层供应链图、18 家对照表、RDAP 查询截图、Scamalytics Server 字段截图。
+`images/` 内含 7 张：封面、七层供应链图、18 家对照表、RDAP 查询截图、Scamalytics Server 字段截图。
 
 ## 关键事实（供快速引用）
 
