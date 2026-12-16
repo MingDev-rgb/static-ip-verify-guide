@@ -91,8 +91,6 @@
 
 > 真住宅 > 小众 ISP 零售 > 大众 ISP 零售 > ISP 代理 > 机房伪装 ISP > IDC > 广播数据中心
 
-![七层资源等级](images/2-七层供应链.png)
-
 展开的定义、案例、为什么没有“定制真住宅”，见 [文档 11](docs/11-你买到的究竟是什么.md)。
 
 ---
@@ -164,8 +162,6 @@
 3. **Scamalytics**：`Server` / `Anonymizing VPN` / Fraud。
 4. **黑名单**：Spamhaus SBL / AbuseIPDB；整段黑名单，换尾数没用。
 5. **ping0 / 其他站**：只作交叉参考，别当唯一判据。
-
-![测一次 IP 的四步](images/1-验证步骤.png)
 
 **身份是门票，记录是座位。**
 
